@@ -73,7 +73,7 @@ const MOCK_LISTINGS: PhoneListing[] = [
     shopId: 'shop1',
     brand: 'Apple',
     model: 'iPhone 13',
-    price: 45000,
+    price: 4500,
     storage: '128GB',
     ram: '4GB',
     condition: 'excellent',
